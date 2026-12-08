@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowRight, FileText, MapPin } from 'lucide-react';
+import { ArrowRight, FileText } from 'lucide-react';
 import { GithubIcon } from './Icons';
 import { profileData } from '../data/profile';
 
@@ -15,17 +15,6 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto text-center space-y-5 sm:space-y-6">
-          
-          {/* Top Status & Location Badge */}
-          <div className="inline-flex flex-wrap items-center justify-center gap-1.5 sm:gap-2 px-3 py-1 sm:px-4 sm:py-1.5 rounded-full bg-slate-100 border border-slate-200 text-xs sm:text-sm font-medium text-slate-700 shadow-subtle hover:border-slate-300 transition-colors max-w-full">
-            <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse flex-shrink-0" />
-            <span className="font-bold text-navy-900">Available for Hire & Sponsorship:</span>
-            <span>Business Analyst • Product Owner • Tech Lead</span>
-            <span className="text-slate-300 hidden sm:inline">•</span>
-            <span className="text-slate-600 hidden sm:inline flex items-center gap-1 font-semibold">
-              <MapPin className="w-3.5 h-3.5 inline text-blue-600" /> Open to Relocate Anywhere
-            </span>
-          </div>
 
           {/* Main Name */}
           <h1 className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-navy-900 leading-[1.1] break-words">
@@ -36,16 +25,14 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
           <p className="text-sm sm:text-base md:text-lg lg:text-xl font-bold text-slate-800 tracking-tight whitespace-normal sm:whitespace-nowrap">
             <span className="text-blue-700">Business Analyst</span>
             <span className="text-slate-400 mx-1 font-light">|</span>
-            <span className="text-navy-900">Product Owner</span>
+            <span className="text-navy-900">Product Analyst</span>
             <span className="text-slate-400 mx-1 font-light">|</span>
-            <span className="text-emerald-700">Digital Product Builder & Founder</span>
+            <span className="text-emerald-700">Digital Product Strategy</span>
           </p>
 
           {/* Value Proposition */}
           <p className="text-sm sm:text-base md:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed">
-            4 years of experience translating business problems into high-impact products. 
-            Bridging stakeholder requirements (BRD/FRD/User Stories), CRM workflow optimization, 
-            and scalable web systems. Contributed to scaling client organic search sessions by{' '}
+            Business Analyst with 2+ years of experience in business analysis, digital product delivery, and workflow optimization, backed by ~4 years of overall professional experience in technology and digital operations. Bridging stakeholder requirements (BRD/FRD/User Stories), CRM workflows, and scalable web systems. Contributed to scaling client organic search sessions by{' '}
             <strong className="text-navy-900 font-bold underline decoration-blue-400 decoration-2 underline-offset-2">
               +1,027% in 4 months
             </strong>.

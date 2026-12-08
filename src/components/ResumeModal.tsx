@@ -72,7 +72,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
               {profileData.fullName.toUpperCase()}
             </h1>
             <p className="text-xs sm:text-sm font-bold text-blue-800 tracking-wide">
-              BUSINESS ANALYST | PRODUCT OWNER | FULL-STACK DEVELOPER
+              BUSINESS ANALYST | PRODUCT ANALYST | DIGITAL PRODUCT STRATEGY
             </p>
             <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-xs text-slate-600 font-medium pt-0.5">
               <a href={`mailto:${profileData.email}`} className="text-blue-700 font-semibold hover:underline">
